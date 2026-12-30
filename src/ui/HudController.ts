@@ -21,7 +21,7 @@ const PROVIDER_DEFAULTS: Record<LLMProvider, { baseUrl: string; model: string }>
 };
 const DEFAULT_DEMO_LLM_CONFIG: LLMRuntimeConfig = {
   provider: 'deepseek',
-  apiKey: 'sk-8ab901ac45224572bb4e7465db0d2909',
+  apiKey: "",
   baseUrl: 'https://api.deepseek.com',
   model: 'deepseek-v4-flash',
   useFallback: true,
